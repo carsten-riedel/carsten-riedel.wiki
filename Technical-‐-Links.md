@@ -7,3 +7,6 @@
 ## PowerShell Repositories
 - [PowerShell Production Gallery](https://www.powershellgallery.com) - The official PowerShell module repository for publishing and consuming PowerShell packages.
 - [PowerShell Test Gallery](https://www.poshtestgallery.com) - A test instance of the PowerShell Gallery for experimenting with package publishing and testing, but accounts may be deleted without notice.
+
+
+[TFM](https://learn.microsoft.com/de-de/dotnet/standard/frameworks) 
